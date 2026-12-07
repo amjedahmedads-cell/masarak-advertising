@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: masarak-whatsapp-api
+    runtime: docker
+    rootDir: whatsapp-api
+    healthCheckPath: /health
+    envVars:
+      - key: WHATSAPP_VERIFY_TOKEN
+        sync: false
+      - key: WHATSAPP_ACCESS_TOKEN
+        sync: false
+      - key: WHATSAPP_PHONE_NUMBER_ID
+        value: "1210851818788604"
+      - key: META_APP_SECRET
+        sync: false
+      - key: ELEVENLABS_API_KEY
+        sync: false
+      - key: ELEVENLABS_AGENT_ID
+        value: agent_7601m96n66gbfn9smfc1a34s2678
+      - key: ELEVENLABS_AGENT_BRANCH_ID
+        value: agtbrch_9401m96n66gceqa88fs6b2ex54k6
+      - key: AGENT_TIMEOUT_MS
+        value: "25000"
+      - key: META_GRAPH_API_VERSION
+        value: v27.0
